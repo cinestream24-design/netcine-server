@@ -1,0 +1,181 @@
+#EXTM3U
+#EXTINF:-1 group-title="Filmes e Series",A&E
+https://np.sv-nl-07-cloudfront-net.lat/temp/ae.m3u8
+#EXTINF:-1 group-title="Filmes e Series",AMC
+https://np.sv-nl-07-cloudfront-net.lat/temp/amc.m3u8
+#EXTINF:-1 group-title="Filmes e Series",AXN
+https://np.sv-nl-07-cloudfront-net.lat/temp/axn.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Animal Planet
+https://np.sv-nl-07-cloudfront-net.lat/temp/animalplanet.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Arte 1
+https://np.sv-nl-07-cloudfront-net.lat/temp/arte1.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",BIS
+https://np.sv-nl-07-cloudfront-net.lat/temp/bis.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Band
+https://np.sv-nl-07-cloudfront-net.lat/temp/band.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Band RJ
+https://np.sv-nl-07-cloudfront-net.lat/temp/bandrj.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Band SP
+https://np.sv-nl-07-cloudfront-net.lat/temp/bandsp.m3u8
+#EXTINF:-1 group-title="Noticias",BandNews
+https://np.sv-nl-07-cloudfront-net.lat/temp/bandnews.m3u8
+#EXTINF:-1 group-title="Esportes",Bandsports
+https://np.sv-nl-07-cloudfront-net.lat/temp/bandsports.m3u8
+#EXTINF:-1 group-title="Noticias",CNN Brasil
+https://np.sv-nl-07-cloudfront-net.lat/temp/cnnbrasil.m3u8
+#EXTINF:-1 group-title="Infantil",Cartoon Network
+https://np.sv-nl-07-cloudfront-net.lat/temp/cartoonnetwork.m3u8
+#EXTINF:-1 group-title="Infantil",Cartoonito
+https://np.sv-nl-07-cloudfront-net.lat/temp/cartoonito.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Cinemax
+https://np.sv-nl-07-cloudfront-net.lat/temp/cinemax.m3u8
+#EXTINF:-1 group-title="Esportes",Combate
+https://np.sv-nl-07-cloudfront-net.lat/temp/combate.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Discovery Channel
+https://np.sv-nl-07-cloudfront-net.lat/temp/discoverychannel.m3u8
+#EXTINF:-1 group-title="Infantil",Discovery Kids
+https://np.sv-nl-07-cloudfront-net.lat/temp/discoverykids.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Discovery Science
+https://np.sv-nl-07-cloudfront-net.lat/temp/discoveryscience.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Discovery Turbo
+https://np.sv-nl-07-cloudfront-net.lat/temp/discoveryturbo.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Discovery World
+https://np.sv-nl-07-cloudfront-net.lat/temp/discoveryworld.m3u8
+#EXTINF:-1 group-title="Esportes",ESPN
+https://np.sv-nl-07-cloudfront-net.lat/temp/espn.m3u8
+#EXTINF:-1 group-title="Esportes",ESPN 2
+https://np.sv-nl-07-cloudfront-net.lat/temp/espn2.m3u8
+#EXTINF:-1 group-title="Esportes",ESPN 3
+https://np.sv-nl-07-cloudfront-net.lat/temp/espn3.m3u8
+#EXTINF:-1 group-title="Esportes",ESPN 4
+https://np.sv-nl-07-cloudfront-net.lat/temp/espn4.m3u8
+#EXTINF:-1 group-title="Esportes",ESPN 5
+https://np.sv-nl-07-cloudfront-net.lat/temp/espn5.m3u8
+#EXTINF:-1 group-title="Esportes",ESPN 6
+https://np.sv-nl-07-cloudfront-net.lat/temp/espn6.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Food Network
+https://np.sv-nl-07-cloudfront-net.lat/temp/foodnetwork.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",GNT
+https://np.sv-nl-07-cloudfront-net.lat/temp/gnt.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo CE
+https://np.sv-nl-07-cloudfront-net.lat/temp/globoce.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo DF
+https://np.sv-nl-07-cloudfront-net.lat/temp/globodf.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo ES
+https://np.sv-nl-07-cloudfront-net.lat/temp/globoes.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo GO
+https://np.sv-nl-07-cloudfront-net.lat/temp/globogo.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo MG
+https://np.sv-nl-07-cloudfront-net.lat/temp/globomg.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo PE
+https://np.sv-nl-07-cloudfront-net.lat/temp/globope.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo RJ
+https://np.sv-nl-07-cloudfront-net.lat/temp/globorj.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo RS
+https://np.sv-nl-07-cloudfront-net.lat/temp/globors.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Globo SP
+https://np.sv-nl-07-cloudfront-net.lat/temp/globosp.m3u8
+#EXTINF:-1 group-title="Noticias",GloboNews
+https://np.sv-nl-07-cloudfront-net.lat/temp/globonews.m3u8
+#EXTINF:-1 group-title="Infantil",Gloob
+https://np.sv-nl-07-cloudfront-net.lat/temp/gloob.m3u8
+#EXTINF:-1 group-title="Filmes e Series",HBO
+https://np.sv-nl-07-cloudfront-net.lat/temp/hbo.m3u8
+#EXTINF:-1 group-title="Filmes e Series",HBO 2
+https://np.sv-nl-07-cloudfront-net.lat/temp/hbo2.m3u8
+#EXTINF:-1 group-title="Filmes e Series",HBO Family
+https://np.sv-nl-07-cloudfront-net.lat/temp/hbofamily.m3u8
+#EXTINF:-1 group-title="Filmes e Series",HBO Mundi
+https://np.sv-nl-07-cloudfront-net.lat/temp/hbomundi.m3u8
+#EXTINF:-1 group-title="Filmes e Series",HBO Plus
+https://np.sv-nl-07-cloudfront-net.lat/temp/hboplus.m3u8
+#EXTINF:-1 group-title="Filmes e Series",HBO Pop
+https://np.sv-nl-07-cloudfront-net.lat/temp/hbopop.m3u8
+#EXTINF:-1 group-title="Filmes e Series",HBO Xtreme
+https://np.sv-nl-07-cloudfront-net.lat/temp/hboxtreme.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",HGTV
+https://np.sv-nl-07-cloudfront-net.lat/temp/hgtv.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",History
+https://np.sv-nl-07-cloudfront-net.lat/temp/history.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",History 2
+https://np.sv-nl-07-cloudfront-net.lat/temp/history2.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",MTV
+https://np.sv-nl-07-cloudfront-net.lat/temp/mtv.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Megapix
+https://np.sv-nl-07-cloudfront-net.lat/temp/megapix.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Multishow
+https://np.sv-nl-07-cloudfront-net.lat/temp/multishow.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",Off
+https://np.sv-nl-07-cloudfront-net.lat/temp/off.m3u8
+#EXTINF:-1 group-title="Esportes",Premiere
+https://np.sv-nl-07-cloudfront-net.lat/temp/premiere.m3u8
+#EXTINF:-1 group-title="Esportes",Premiere 2
+https://np.sv-nl-07-cloudfront-net.lat/temp/premiere2.m3u8
+#EXTINF:-1 group-title="Esportes",Premiere 3
+https://np.sv-nl-07-cloudfront-net.lat/temp/premiere3.m3u8
+#EXTINF:-1 group-title="Esportes",Premiere 4
+https://np.sv-nl-07-cloudfront-net.lat/temp/premiere4.m3u8
+#EXTINF:-1 group-title="Esportes",Premiere 5
+https://np.sv-nl-07-cloudfront-net.lat/temp/premiere5.m3u8
+#EXTINF:-1 group-title="Esportes",Premiere 6
+https://np.sv-nl-07-cloudfront-net.lat/temp/premiere6.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Record
+https://np.sv-nl-07-cloudfront-net.lat/temp/record.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Record MG
+https://np.sv-nl-07-cloudfront-net.lat/temp/recordmg.m3u8
+#EXTINF:-1 group-title="Noticias",Record News
+https://np.sv-nl-07-cloudfront-net.lat/temp/recordnews.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Record RJ
+https://np.sv-nl-07-cloudfront-net.lat/temp/recordrj.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Record SP
+https://np.sv-nl-07-cloudfront-net.lat/temp/recordsp.m3u8
+#EXTINF:-1 group-title="Canais Abertos",Rede Vida
+https://np.sv-nl-07-cloudfront-net.lat/temp/redevida.m3u8
+#EXTINF:-1 group-title="Canais Abertos",RedeTV
+https://np.sv-nl-07-cloudfront-net.lat/temp/redetv.m3u8
+#EXTINF:-1 group-title="Canais Abertos",SBT
+https://np.sv-nl-07-cloudfront-net.lat/temp/sbt.m3u8
+#EXTINF:-1 group-title="Canais Abertos",SBT RJ
+https://np.sv-nl-07-cloudfront-net.lat/temp/sbtrj.m3u8
+#EXTINF:-1 group-title="Canais Abertos",SBT SP
+https://np.sv-nl-07-cloudfront-net.lat/temp/sbtsp.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Sony Channel
+https://np.sv-nl-07-cloudfront-net.lat/temp/sonychannel.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Space
+https://np.sv-nl-07-cloudfront-net.lat/temp/space.m3u8
+#EXTINF:-1 group-title="Esportes",SporTV
+https://np.sv-nl-07-cloudfront-net.lat/temp/sportv.m3u8
+#EXTINF:-1 group-title="Esportes",SporTV 2
+https://np.sv-nl-07-cloudfront-net.lat/temp/sportv2.m3u8
+#EXTINF:-1 group-title="Esportes",SporTV 3
+https://np.sv-nl-07-cloudfront-net.lat/temp/sportv3.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Studio Universal
+https://np.sv-nl-07-cloudfront-net.lat/temp/studiouniversal.m3u8
+#EXTINF:-1 group-title="Filmes e Series",TCM
+https://np.sv-nl-07-cloudfront-net.lat/temp/tcm.m3u8
+#EXTINF:-1 group-title="Documentarios e Variedades",TLC
+https://np.sv-nl-07-cloudfront-net.lat/temp/tlc.m3u8
+#EXTINF:-1 group-title="Filmes e Series",TNT
+https://np.sv-nl-07-cloudfront-net.lat/temp/tnt.m3u8
+#EXTINF:-1 group-title="Filmes e Series",TNT Novelas
+https://np.sv-nl-07-cloudfront-net.lat/temp/tntnovelas.m3u8
+#EXTINF:-1 group-title="Filmes e Series",TNT Series
+https://np.sv-nl-07-cloudfront-net.lat/temp/tntseries.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Telecine Action
+https://np.sv-nl-07-cloudfront-net.lat/temp/telecineaction.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Telecine Cult
+https://np.sv-nl-07-cloudfront-net.lat/temp/telecinecult.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Telecine Fun
+https://np.sv-nl-07-cloudfront-net.lat/temp/telecinefun.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Telecine Pipoca
+https://np.sv-nl-07-cloudfront-net.lat/temp/telecinepipoca.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Telecine Premium
+https://np.sv-nl-07-cloudfront-net.lat/temp/telecinepremium.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Telecine Touch
+https://np.sv-nl-07-cloudfront-net.lat/temp/telecinetouch.m3u8
+#EXTINF:-1 group-title="Esportes",UFC Fight Pass
+https://np.sv-nl-07-cloudfront-net.lat/temp/ufcfightpass.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Universal TV
+https://np.sv-nl-07-cloudfront-net.lat/temp/universaltv.m3u8
+#EXTINF:-1 group-title="Filmes e Series",Warner Channel
+https://np.sv-nl-07-cloudfront-net.lat/temp/warnerchannel.m3u8
