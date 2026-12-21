@@ -166,9 +166,7 @@ https://np.sv-nl-07-cloudfront-net.lat/temp/telecineaction.m3u8
 #EXTINF:-1 group-title="Filmes e Series",Telecine Cult
 https://np.sv-nl-07-cloudfront-net.lat/temp/telecinecult.m3u8
 #EXTINF:-1 group-title="Filmes e Series",Telecine Fun
-https://live3.aiphotoalbum1.com/live/g22jjmy0o1s0.m3u8
-https://live3.aiphotoalbum1.com/live/f6678jnotiio.m3u8
-https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/temp/21ebd714781b0c4092b0161bb1801dec/error.m3u8
+https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https%3A%2F%2Fb993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat%2Fstream%2F05dc4338a7875f2be5e5b098b3d0f922%2Ferror.txt&r=https%3A%2F%2Fw1.ebtv.lat%2F
 #EXTINF:-1 group-title="Filmes e Series",Telecine Pipoca
 https://np.sv-nl-07-cloudfront-net.lat/temp/telecinepipoca.m3u8
 #EXTINF:-1 group-title="Filmes e Series",Telecine Premium
