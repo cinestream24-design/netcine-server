@@ -167,7 +167,7 @@ https://np.sv-nl-07-cloudfront-net.lat/temp/telecineaction.m3u8
 https://np.sv-nl-07-cloudfront-net.lat/temp/telecinecult.m3u8
 #EXTINF:-1 group-title="Filmes e Series",Telecine Fun
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https%3A%2F%2Fb993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat%2Fstream%2F05dc4338a7875f2be5e5b098b3d0f922%2Ferror.txt&r=https%3A%2F%2Fw1.ebtv.lat%2F
-#EXTINF:-2 group-title="Filmes e Series",Telecine Fun
+#EXTINF:-2 group-title="Filmes e Series",Telecine Fun¹
 https://guirepo-tv-addon.guirepo.workers.dev/live.m3u8?id=grtv%3Ach%3Atc-fun&p=reidosembeds&label=Rei+dos+Embeds+-+Telecine+Fun
 #EXTINF:-1 group-title="Filmes e Series",Telecine Pipoca
 https://np.sv-nl-07-cloudfront-net.lat/temp/telecinepipoca.m3u8
