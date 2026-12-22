@@ -147,8 +147,11 @@ https://np.sv-nl-07-cloudfront-net.lat/temp/space.m3u8
 #EXTINF:-1 group-title="Esportes",SporTV
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/sportv.m3u8
 
-#EXTINF:-1 group-title="Esportes",SporTV Alternativo 
+#EXTINF:-1 group-title="Esportes",SporTV Alter-1
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https%3A%2F%2Fd1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat%2Fstream%2Fd33122580187dec145444b264dd500b3%2Ferror.txt&r=https%3A%2F%2Fw1.ebtv.lat%2F
+
+#EXTINF:-1 group-title="Esportes",SporTV Alter-2
+https://live3.fxdyo.com/live/f1wu1hk9bksg.m3u8
 
 #EXTINF:-1 group-title="Esportes",SporTV 2
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/sportv2.m3u8
