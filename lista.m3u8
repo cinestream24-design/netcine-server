@@ -26,8 +26,13 @@ https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-clou
 
 #EXTINF:-1 group-title="Infantil",Cartoon Network
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/cartoonnetwork.m3u8
+
 #EXTINF:-1 group-title="Infantil",Cartoon Network alter-1
 https://live3.aiphotoalbum1.com/live/f6gvoobxkoow.m3u8
+
+#EXTINF:-1 group-title="Infantil",Cartoon Network alter-2
+http://vivo.myzapptv.com/live/g6u7xz947gg0.m3u8
+
 
 #EXTINF:-1 group-title="Infantil",Cartoonito
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/cartoonito.m3u8
