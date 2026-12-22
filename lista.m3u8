@@ -143,40 +143,60 @@ https://np.sv-nl-07-cloudfront-net.lat/temp/sbtsp.m3u8
 https://np.sv-nl-07-cloudfront-net.lat/temp/sonychannel.m3u8
 #EXTINF:-1 group-title="Filmes e Series",Space
 https://np.sv-nl-07-cloudfront-net.lat/temp/space.m3u8
+
 #EXTINF:-1 group-title="Esportes",SporTV
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/sportv.m3u8
+
+#EXTINF:-1 group-title="Esportes",SporTV Alternativo 
+https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https%3A%2F%2Fd1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat%2Fstream%2Fd33122580187dec145444b264dd500b3%2Ferror.txt&r=https%3A%2F%2Fw1.ebtv.lat%2F
+
 #EXTINF:-1 group-title="Esportes",SporTV 2
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/sportv2.m3u8
+
 #EXTINF:-1 group-title="Esportes",SporTV 3
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/sportv3.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",Studio Universal
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/studiouniversal.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",TCM
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/tcm.m3u8
+
 #EXTINF:-1 group-title="Documentarios e Variedades",TLC
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/tlc.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",TNT
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/tnt.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",TNT Novelas
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/tntnovelas.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",TNT Series
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/tntseries.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",Telecine Action
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/telecineaction.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",Telecine Cult
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/telecinecult.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",Telecine Fun
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https%3A%2F%2Fb993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat%2Fstream%2F05dc4338a7875f2be5e5b098b3d0f922%2Ferror.txt&r=https%3A%2F%2Fw1.ebtv.lat%2F
 
 #EXTINF:-1 group-title="Filmes e Series",Telecine Pipoca
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/telecinepipoca.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",Telecine Premium
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/telecinepremium.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",Telecine Touch
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/telecinetouch.m3u8
+
 #EXTINF:-1 group-title="Esportes",UFC Fight Pass
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/ufcfightpass.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",Universal TV
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/universaltv.m3u8
+
 #EXTINF:-1 group-title="Filmes e Series",Warner Channel
 https://guirepo-tv-addon.guirepo.workers.dev/hls.m3u8?u=https://np.sv-nl-07-cloudfront-net.lat/temp/warnerchannel.m3u8
